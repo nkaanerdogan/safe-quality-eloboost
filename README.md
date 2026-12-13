@@ -1,6 +1,6 @@
 # Safe&Quality – League of Legends Elo Boost Web Sitesi
 
-- **Canlı Site Adresi:** https://nkaanerdogan.github.io/safe-quality-eloboost/
+- **Canlı Site Adresi:** https://safe-quality-eloboost.netlify.app/
 - **GitHub Deposu:** https://github.com/nkaanerdogan/safe-quality-eloboost
 - **Öğrenci:** Nazmi Kaan Erdoğan – 221401038
 - **Ders:** CEN303 Web Mobil Programlama – Final Projesi
