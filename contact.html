@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Safe&amp;Quality iletişim bilgileri ve booster başvuru formu (demo).">
+  <title>İletişim &amp; Booster Başvurusu | Safe&amp;Quality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Safe&amp;Quality</a>
+    <nav id="main-nav" class="main-nav" aria-label="Ana Gezinme Menüsü">
+      <a href="index.html" class="nav-link">Ana Sayfa</a>
+      <a href="services.html" class="nav-link">Hizmetlerimiz &amp; Sipariş</a>
+      <a href="contact.html" class="nav-link active">İletişim &amp; Booster Başvurusu</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" id="theme-toggle" class="btn-theme" aria-label="Tema Değiştir">Aydınlık Mod</button>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false" aria-controls="main-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>İletişim ve Booster Başvurusu</h1>
+        <p>Herhangi bir sorunuz veya probleminiz varsa bize ulaşabilir ya da ekibimize katılmak için başvuruda bulunabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container two-col-grid">
+        <article class="panel-card">
+          <h2>Destek ve İletişim Bilgileri</h2>
+          <p class="muted-lead">
+            Sorularınız, sorunlarınız ve sipariş taleplerinize <strong>24 saat içinde</strong> cevap verilecektir.
+          </p>
+          <p>Doğrudan E-posta Adresimiz:</p>
+          <a href="mailto:sqboost@gmail.com" class="contact-mail-link">sqboost@gmail.com</a>
+
+          <hr class="section-divider">
+
+          <h2>Booster Başvurusu Gereksinimleri</h2>
+          <p class="muted-text">
+            Aşağıdaki gereksinimleri karşıladığınızı düşünüyorsanız yan taraftaki form üzerinden başvuruda bulunabilirsiniz:
+          </p>
+          <ul class="req-list">
+            <li><strong>Türkiye (TR) Sunucusu:</strong> En az <strong>Üstatlık (Grandmaster)</strong> liginde olmanız gerekmektedir.</li>
+            <li><strong>Avrupa (EUW / EUNE) Sunucuları:</strong> En az <strong>Ustalık (Master)</strong> liginde olmanız gerekmektedir.</li>
+            <li><strong>Davranış Kuralı:</strong> Hesap güvenliğine özen göstermek ve toksik davranışlardan uzak durmak zorunludur.</li>
+          </ul>
+        </article>
+
+        <article class="panel-card">
+          <h2>Mesaj / Booster Başvuru Formu</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="applicant-name">Adınız Soyadınız:</label>
+              <input type="text" id="applicant-name" name="applicant-name" placeholder="Örn: Ahmet Yılmaz" required minlength="3">
+              <small id="error-name" class="error-text" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="applicant-email">E-posta Adresiniz:</label>
+              <input type="email" id="applicant-email" name="applicant-email" placeholder="ornek@eposta.com" required>
+              <small id="error-email" class="error-text" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="topic-select">Başvuru / İletişim Konusu:</label>
+              <select id="topic-select" name="topic-select" required>
+                <option value="Genel Destek">Genel Destek &amp; Sipariş Sorusu</option>
+                <option value="TR Booster Başvurusu">Booster Başvurusu (TR - Min. Üstatlık)</option>
+                <option value="EUW Booster Başvurusu">Booster Başvurusu (EUW - Min. Ustalık)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="summoner-proof">Sihirdar Adı &amp; Güncel Lig:</label>
+              <input type="text" id="summoner-proof" name="summoner-proof" placeholder="Örn: ShadowBlade#TR1 - Üstatlık 420 LP" required minlength="3">
+              <small id="error-proof" class="error-text" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="applicant-message">Mesajınız veya Oyun Deneyiminiz (En az 20 karakter):</label>
+              <textarea id="applicant-message" name="applicant-message" rows="4" placeholder="Ana koridorunuzu, şampiyon havuzunuzu veya sorunuzu detaylıca yazınız..." required minlength="20"></textarea>
+              <small id="char-counter" class="char-counter">0 / 20 minimum karakter</small>
+              <small id="error-message" class="error-text" aria-live="polite"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Gönder</button>
+          </form>
+
+          <div id="contact-feedback" class="feedback-box hidden" role="status"></div>
+          <div id="submission-log" class="submission-log" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Safe&amp;Quality Elo Boost. Tüm hakları saklıdır.</p>
+      <div class="footer-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="services.html">Hizmetler</a>
+        <a href="contact.html">İletişim &amp; Başvuru</a>
+      </div>
+      <a href="mailto:sqboost@gmail.com">sqboost@gmail.com</a>
+    </div>
+    <p class="container demo-note">Bu site CEN303 Web ve Mobil Programlama dersi için hazırlanmış eğitim amaçlı bir demodur; gerçek sipariş alınmaz, formlar veri göndermez.</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
